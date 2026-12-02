@@ -1,0 +1,9 @@
+# docs.coralogix.com is retired: every page 301s to https://coralogix.com/docs/ at the Cloudflare edge.
+# Point crawlers at the canonical documentation sitemap instead of this host's (redirect-only) URLs.
+User-agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+Disallow: /cdn-cgi/
+Allow: /_next/image
+Disallow: /_next/
+
+Sitemap: https://coralogix.com/docs/sitemap.xml
