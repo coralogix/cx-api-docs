@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Intentionally empty. Every docs.coralogix.com URL 301s to https://coralogix.com/docs/;
+     the canonical sitemap is https://coralogix.com/docs/sitemap.xml (listed in robots.txt).
+     This file overrides the sitemap Mintlify would otherwise generate from docs.json. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>
