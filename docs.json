@@ -111,6 +111,7 @@
               "api-reference/v5/case-settings-service/get-a-case-settings-team-configuration",
               "api-reference/v5/case-settings-service/get-system-default-case-settings-team-configuration-settings",
               "api-reference/v5/case-settings-service/get-the-active-case-settings-team-configuration",
+              "api-reference/v5/case-settings-service/resolve-case-settings",
               "api-reference/v5/case-settings-service/update-a-case-settings-team-configuration"
             ]
           },
@@ -131,13 +132,21 @@
               "api-reference/v5/cases-service/assign-multiple-cases-to-a-user",
               "api-reference/v5/cases-service/close-a-case",
               "api-reference/v5/cases-service/close-multiple-cases",
+              "api-reference/v5/cases-service/create-case",
               "api-reference/v5/cases-service/get-available-filter-values",
               "api-reference/v5/cases-service/get-available-grouping-keys",
               "api-reference/v5/cases-service/get-case-by-id",
               "api-reference/v5/cases-service/get-case-by-indicator",
               "api-reference/v5/cases-service/get-case-deep-links",
+              "api-reference/v5/cases-service/get-case-effective-settings",
+              "api-reference/v5/cases-service/get-case-insights",
+              "api-reference/v5/cases-service/get-linked-cases",
+              "api-reference/v5/cases-service/get-multiple-cases-by-id",
+              "api-reference/v5/cases-service/link-a-case-to-another-case",
               "api-reference/v5/cases-service/list-cases-with-filters",
+              "api-reference/v5/cases-service/mute-a-case",
               "api-reference/v5/cases-service/override-priority-for-multiple-cases",
+              "api-reference/v5/cases-service/refresh-case-insights",
               "api-reference/v5/cases-service/remove-assignment-from-multiple-cases",
               "api-reference/v5/cases-service/remove-case-assignment",
               "api-reference/v5/cases-service/remove-priority-override",
@@ -146,6 +155,8 @@
               "api-reference/v5/cases-service/resolve-multiple-cases",
               "api-reference/v5/cases-service/set-priority-override",
               "api-reference/v5/cases-service/unacknowledge-a-case",
+              "api-reference/v5/cases-service/unlink-a-case-from-another-case",
+              "api-reference/v5/cases-service/unmute-a-case",
               "api-reference/v5/cases-service/update-case-fields"
             ]
           },
@@ -165,7 +176,11 @@
               "api-reference/v5/connectors-service/create-a-connector",
               "api-reference/v5/connectors-service/delete-a-connector",
               "api-reference/v5/connectors-service/get-a-connector",
+              "api-reference/v5/connectors-service/get-a-connector-edit-link",
+              "api-reference/v5/connectors-service/get-a-connector-summary",
               "api-reference/v5/connectors-service/get-connector-type-summaries",
+              "api-reference/v5/connectors-service/initialize-a-connector",
+              "api-reference/v5/connectors-service/initialize-a-connector-update",
               "api-reference/v5/connectors-service/list-connector-summaries",
               "api-reference/v5/connectors-service/list-connectors",
               "api-reference/v5/connectors-service/replace-a-connector"
@@ -222,20 +237,6 @@
               "api-reference/v5/dashboard-service/replace-a-dashboard",
               "api-reference/v5/dashboard-service/replace-the-default-dashboard",
               "api-reference/v5/dashboard-service/validate-a-dashboard-and-return-issues"
-            ]
-          },
-          {
-            "group": "Data Usage Service",
-            "pages": [
-              "api-reference/v5/data-usage-service/overview",
-              "api-reference/v5/data-usage-service/get-daily-usage-evaluation-tokens",
-              "api-reference/v5/data-usage-service/get-daily-usage-processed-gbs",
-              "api-reference/v5/data-usage-service/get-daily-usage-units",
-              "api-reference/v5/data-usage-service/get-data-usage",
-              "api-reference/v5/data-usage-service/get-data-usage-metrics-export-status",
-              "api-reference/v5/data-usage-service/get-logs-count",
-              "api-reference/v5/data-usage-service/get-spans-count",
-              "api-reference/v5/data-usage-service/update-data-usage-metrics-export-status"
             ]
           },
           {
@@ -541,6 +542,7 @@
               "api-reference/v5/slos-service/create-slo",
               "api-reference/v5/slos-service/delete-slo",
               "api-reference/v5/slos-service/get-slo",
+              "api-reference/v5/slos-service/get-slo-status",
               "api-reference/v5/slos-service/get-slo-zero-state",
               "api-reference/v5/slos-service/list-slos",
               "api-reference/v5/slos-service/replace-slo",
